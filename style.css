@@ -1,0 +1,63 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+}
+
+.container {
+  background: #84a1ff;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(144, 179, 255, 0.3);
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  max-width: 1000px;
+  width: 100%;
+  
+}
+
+.form-section, .illustration-section {
+  padding: 40px;
+}
+
+.form-section {
+  background: #98cdff;
+  
+}
+
+.form-section h2 {
+  color: #7199ff;
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-group { margin-bottom: 15px; }
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e3efff;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+textarea { min-height: 100px; resize: vertical; }
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: #0f52fc;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.img{
+    height: 200px;
+    width: 300px;
+}

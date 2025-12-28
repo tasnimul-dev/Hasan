@@ -1,0 +1,261 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #c00;
+  padding: 1rem 2rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  background: url('racecar.jpg') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  background: rgba(255, 38, 38, 0.6);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.hero button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background: #c00;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.gif-container { text-align: center;  margin-top: 50px; } 
+img 
+{ width: 300px; border-radius: 10px;
+ }
+
+footer {
+  background: #ffc874;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.vdo{
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+
+
+
+
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #ff7979;
+    }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .hero .background {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+      filter: brightness(0.6);
+    }
+
+    .hero .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom right, rgb(255, 255, 255), rgb(255, 255, 255));
+      z-index: 2;
+    }
+
+    .hero .content {
+      position: absolute;
+      top: 50%;
+      left: 5%;
+      transform: translateY(-50%);
+      z-index: 3;
+      max-width: 600px;
+    }
+
+    .image{
+      position: Right;
+
+    }
+
+    .hero .content h1 {
+      font-size: 2.5em;
+      margin: 0 0 20px;
+      line-height: 1.2;
+      color: #ffb300;
+    }
+
+    .hero .content p {
+      font-size: 1.1em;
+      margin-bottom: 20px;
+      color: #ff0606;
+    }
+
+    .hero .content .button {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #fff;
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .hero .car {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 50%;
+      z-index: 3;
+    }
+
+    @media (max-width: 768px) {
+      .hero .content {
+        left: 5%;
+        right: 5%;
+      }
+      .hero .car {
+        width: 80%;
+        right: 10%;
+      }
+    }
+
+
+
+
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0a0a0a;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.gallery {
+  display: flex;
+  gap: 24px;
+  padding: 40px;
+  max-width: 1200px;
+}
+
+.card {
+  position: relative;
+  width: 500px;
+  height: 600px;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  color: #fff;
+}
+
+.overlay h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.overlay p {
+  margin: 8px 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #d60000;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 999px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #a10000;
+}
+
+
+
+
+
+
+
+

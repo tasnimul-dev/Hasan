@@ -1,0 +1,15 @@
+@keyframes ramulas{
+    from{background-color: brown;}
+    to {  background-color: yellowgreen; }
+
+}
+#example{
+    width: 15px;
+    height: 15px;
+    animation-name:ramulas;
+    background-color: blueviolet;
+  animation-iteration-count: infinite;
+    animation-duration: 2s;
+    animation-delay: 2s;
+}
+
